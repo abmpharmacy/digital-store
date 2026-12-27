@@ -1,133 +1,52 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101311">
-  <meta name="description" content="Thoughtful digital templates, planners and creative tools for people building something of their own.">
-  <title>Digital Nest — Digital tools for your next big idea</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261228-2">
-</head>
-<body>
-  <div class="announcement"><span class="announcement-dot"></span> A little studio for your next big idea <span class="announcement-arrow">↗</span></div>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="Digital Nest home"><span class="brand-mark">dn<span>✳</span></span><span>digital<span class="brand-light">nest</span></span></a>
-    <nav aria-label="Main navigation">
-      <a href="#collection">Discover</a>
-      <a href="#about">Our story</a>
-      <a class="nav-cta" href="#collection">Explore the shop <span>↗</span></a>
-    </nav>
-  </header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Digital Nest — Digital tools for your next big idea</title>
+<meta name="description" content="Digital templates, planners and creative tools."><meta property="og:title" content="Digital Nest"><meta property="og:image" content="https://abmpharmacy.github.io/digital-store/og.png"><link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Manrope:wght@800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:dark;--bg:#07070c;--card:#11111a;--line:#ffffff1a;--text:#f4f4fb;--muted:#a5a5ba;--a:#39ffb6;--b:#8b5cff}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:#07070cd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font:800 22px Manrope,sans-serif}.logo b,em{color:var(--a);font-style:normal}
+.hero{position:relative;text-align:center;padding:90px 20px}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 25% 30%,#8b5cff55,transparent 45%),radial-gradient(circle at 78% 65%,#39ffb633,transparent 42%)}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.15}h1{font-size:clamp(42px,9vw,84px);letter-spacing:-.03em}h2{font-size:clamp(30px,5vw,46px)}
+h1 em{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:520px;margin:20px auto 30px}
+.btn,.ghost{display:inline-block;padding:12px 22px;border-radius:40px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.25s}
+.btn{background:var(--a);color:#04140d;border-color:var(--a)}.btn:hover{box-shadow:0 0 28px #39ffb688;transform:translateY(-2px)}.ghost:hover{border-color:var(--b);box-shadow:0 0 20px #8b5cff66}
+section{padding-top:60px;padding-bottom:30px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.chip{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:30px;padding:8px 16px;cursor:pointer;font:inherit;font-size:14px}
+.chip[aria-pressed=true]{color:var(--a);border-color:var(--a)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;transition:.3s;display:flex;flex-direction:column;gap:10px}
+.card[hidden]{display:none}.card:hover{transform:translateY(-6px);border-color:var(--b);box-shadow:0 12px 40px #8b5cff33}
+.art{height:180px;border-radius:14px;display:grid;place-items:center;font-size:80px;color:#fff;background:linear-gradient(135deg,#8b5cff,#ff4fa3)}
+.planning{background:linear-gradient(135deg,#0ea5e9,#39ffb6)}.branding{background:linear-gradient(135deg,#f59e0b,#ff4fa3)}
+small{color:var(--a);font-size:12px;letter-spacing:1px}.card p{color:var(--muted);font-size:14px;flex:1}.row{display:flex;gap:8px;flex-wrap:wrap}
+.cta{margin-top:60px;margin-bottom:40px;text-align:center;padding:50px 20px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(135deg,#8b5cff22,#39ffb611)}
+.cta p{color:var(--muted);margin:12px 0 22px}footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 20px 90px;border-top:1px solid var(--line)}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;box-shadow:0 6px 24px #000a}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="eyebrow-line"></span> DIGITAL GOODS, THOUGHTFULLY MADE</span>
-        <h1>Make space<br>for your <em>next.</em></h1>
-        <p class="hero-description">A considered collection of digital tools for creative minds, growing businesses and everyday doers.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#collection">Explore the collection <span>↘</span></a>
-          <span class="hero-caption"><span class="caption-star">✳</span> Simple tools. More room to create.</span>
-        </div>
-        <div class="hero-proof"><span class="proof-line"></span><span>DESIGNED TO MAKE THE EVERYDAY A LITTLE EASIER</span></div>
-      </div>
-      <div class="hero-visual" aria-label="Digital Nest collection preview">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-glow"></div>
-        <div class="floating-tag tag-top"><span class="tag-icon">✳</span><span>IDEAS, ORGANIZED</span></div>
-        <div class="hero-sheet sheet-back"><span class="sheet-kicker">A FRESH START</span><strong>Think<br>big. Start<br>small.</strong><span class="sheet-number">DN / 001</span></div>
-        <div class="hero-sheet sheet-front"><span class="sheet-kicker">THE CREATIVE EDIT</span><strong>Make it<br><em>happen.</em></strong><div class="sheet-rule"></div><span class="sheet-footer">PLAN · CREATE · REPEAT</span></div>
-        <div class="floating-tag tag-bottom"><span class="tag-check">✓</span><span>MADE FOR YOUR MOMENT</span></div>
-        <span class="visual-spark spark-a">✳</span><span class="visual-spark spark-b">✦</span>
-      </div>
-      <div class="hero-index"><span>01</span><span class="index-line"></span><span>THE DIGITAL NEST EDIT</span></div>
-    </section>
-
-    <section class="ticker" aria-label="Store highlights">
-      <div class="ticker-track"><span>TOOLS FOR GOOD IDEAS</span><b>✳</b><span>MADE TO BE YOURS</span><b>✳</b><span>LESS FUSS, MORE FLOW</span><b>✳</b><span>TOOLS FOR GOOD IDEAS</span><b>✳</b><span>MADE TO BE YOURS</span><b>✳</b><span>LESS FUSS, MORE FLOW</span><b>✳</b></div>
-    </section>
-
-    <section class="collection section" id="collection">
-      <div class="section-topline"><span class="eyebrow">THE DIGITAL NEST SHOP</span><span class="section-count">CURATED FOR YOUR EVERYDAY <b>— 01 / 03</b></span></div>
-      <div class="section-heading">
-        <div><h2>Find your next<br><em>good thing.</em></h2></div>
-        <p>Little resources with big potential. Explore tools made to help you plan, create and bring your ideas to life.</p>
-      </div>
-      <div class="collection-toolbar">
-        <div class="filter-list" role="group" aria-label="Filter products">
-          <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">All items <span>03</span></button>
-          <button class="filter-chip" type="button" data-filter="social" aria-pressed="false">Social media</button>
-          <button class="filter-chip" type="button" data-filter="planning" aria-pressed="false">Planning</button>
-          <button class="filter-chip" type="button" data-filter="branding" aria-pressed="false">Branding</button>
-        </div>
-        <span class="sort-note"><span class="live-dot"></span> SMALL COLLECTION, BIG IDEAS</span>
-      </div>
-
-      <div class="product-grid" id="product-grid">
-        <article class="product-card featured-product" data-category="social">
-          <a class="product-art template-art" href="https://www.canva.com/d/zhZC1bbraycedS1" target="_blank" rel="noopener" aria-label="Open Canva preview for Instagram templates">
-            <span class="art-index">DN / 001</span>
-            <div class="mock-post post-one"><span>THE LITTLE BUSINESS EDIT</span><strong>Something<br><em>good</em> is<br>happening.</strong><i>01 — 06</i></div>
-            <div class="mock-post post-two"><span>A NOTE FOR YOU</span><strong>Made with<br>love. Shared<br>with <em>you.</em></strong><i>06 — 06</i></div>
-            <span class="art-bubble">6<br><small>DESIGNS</small></span>
-            <span class="preview-corner">PREVIEW ↗</span>
-          </a>
-          <div class="product-info">
-            <div class="product-category">01 / SOCIAL MEDIA · CANVA</div>
-            <div class="product-title-row"><h3>Small Business<br>Instagram Templates</h3><span class="status-pill status-preview">Preview</span></div>
-            <p>Six coordinated, editable Canva post designs to give your small business a thoughtful, consistent look.</p>
-            <a class="product-link" href="https://www.canva.com/d/zhZC1bbraycedS1" target="_blank" rel="noopener">Explore the preview <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="product-card" data-category="planning">
-          <div class="product-art planner-art">
-            <span class="art-index">DN / 002</span>
-            <div class="planner-paper"><span>THE WEEKLY EDIT</span><strong>Make room<br>for what<br><em>matters.</em></strong><div class="planner-lines"><i></i><i></i><i></i></div><span class="planner-bottom">FOCUS · FLOW · RESET</span></div>
-            <span class="planner-stamp">A FRESH<br>WEEK</span>
-          </div>
-          <div class="product-info">
-            <div class="product-category">02 / PLANNING</div>
-            <div class="product-title-row"><h3>Weekly Focus<br>Planner</h3><span class="status-pill">Coming soon</span></div>
-            <p>A calm, uncomplicated space to map your priorities and make the week feel more intentional.</p>
-            <span class="product-link disabled-link">In the making <span>✳</span></span>
-          </div>
-        </article>
-
-        <article class="product-card" data-category="branding">
-          <div class="product-art brand-art">
-            <span class="art-index">DN / 003</span>
-            <div class="brand-paper"><span>YOUR BRAND, YOUR WAY</span><strong>Make it<br><em>memorable.</em></strong><div class="brand-swatches"><i></i><i></i><i></i><i></i></div><span class="brand-bottom">MINI BRAND STARTER KIT</span></div>
-            <span class="brand-orb">✳</span>
-          </div>
-          <div class="product-info">
-            <div class="product-category">03 / BRANDING</div>
-            <div class="product-title-row"><h3>Mini Brand<br>Starter Kit</h3><span class="status-pill">Coming soon</span></div>
-            <p>A simple starting point for shaping a recognizable look and feel for your small business.</p>
-            <span class="product-link disabled-link">In the making <span>✳</span></span>
-          </div>
-        </article>
-      </div>
-      <p class="empty-state" id="empty-state" hidden>No items in this category just yet. Try another collection.</p>
-      <div class="collection-foot"><span>THOUGHTFUL RESOURCES, ONE GOOD IDEA AT A TIME.</span><span>MORE GOOD THINGS ARE ON THE WAY <b>↗</b></span></div>
-    </section>
-
-    <section class="manifesto" id="about">
-      <div class="manifesto-art"><div class="manifesto-ring"></div><div class="manifesto-mark">dn<span>✳</span></div><span class="manifesto-note">A SMALL SPACE<br>FOR BIG IDEAS.</span></div>
-      <div class="manifesto-copy"><span class="eyebrow">A NOTE FROM THE NEST</span><h2>Good ideas deserve<br>a <em>good starting point.</em></h2><p>Digital Nest is a growing little shop for practical digital resources. We believe the right template, a clear plan or a fresh starting point can make creating feel that much easier.</p><p class="manifesto-signoff"><span>✳</span> Thoughtfully made. Ready for what's next.</p><a class="text-arrow" href="#collection">Take a look around <span>↗</span></a></div>
-    </section>
-
-    <section class="closing">
-      <div class="closing-pattern">✳</div>
-      <div class="closing-content"><span class="eyebrow">YOUR NEXT IDEA STARTS SOMEWHERE</span><h2>Make room for<br><em>what's next.</em></h2><p>Explore the collection and find a little something to help you move forward.</p><a class="button button-light" href="#collection">Discover Digital Nest <span>↗</span></a></div>
-      <div class="closing-side-note">DIGITAL GOODS<br>FOR CREATIVE DAYS<br><span>DN — 2026</span></div>
-    </section>
-  </main>
-
-  <footer><a class="brand" href="#"><span class="brand-mark">dn<span>✳</span></span><span>digital<span class="brand-light">nest</span></span></a><span class="footer-copy">© <span id="year"></span> DIGITAL NEST. MADE WITH CARE.</span><a class="footer-top" href="#">BACK TO TOP ↑</a></footer>
-  <script src="script.js?v=20261228-2"></script>
-</body>
-</html>
+.hero h1,.hero p,.hero>.btn{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.hero p{animation-delay:.25s}.hero>.btn{animation-delay:.4s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.hero{overflow:hidden}.hero:before{animation:drift 10s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,4%) scale(1.12)}}
+.reveal{opacity:0;translate:0 36px}.reveal.in{opacity:1;translate:0 0}
+.reveal{transition:opacity .7s,translate .7s,transform .3s,border-color .3s,box-shadow .3s}
+.btn:active,.ghost:active,.chip:active,.card:active{transform:scale(.97)}
+.ticker{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:14px 0;color:var(--a);font-weight:700;letter-spacing:2px;font-size:13px}
+.ticker div{display:inline-block;animation:run 22s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important}.reveal{opacity:1;translate:0 0}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="#">digital<b>nest</b></a><a class="ghost" href="#shop">Shop</a></div></header>
+<main><div class="hero"><h1>Make space<br>for your <em>next.</em></h1><p>Digital tools for creative minds, growing businesses and everyday doers.</p><a class="btn" href="#shop">Explore the collection</a></div>
+<div class="ticker" aria-hidden="true"><div><span>TOOLS FOR GOOD IDEAS ✳ MADE TO BE YOURS ✳ LESS FUSS, MORE FLOW ✳ TOOLS FOR GOOD IDEAS ✳ MADE TO BE YOURS ✳ LESS FUSS, MORE FLOW ✳ TOOLS FOR GOOD IDEAS ✳ MADE TO BE YOURS ✳ LESS FUSS, MORE FLOW ✳ </span><span>TOOLS FOR GOOD IDEAS ✳ MADE TO BE YOURS ✳ LESS FUSS, MORE FLOW ✳ TOOLS FOR GOOD IDEAS ✳ MADE TO BE YOURS ✳ LESS FUSS, MORE FLOW ✳ TOOLS FOR GOOD IDEAS ✳ MADE TO BE YOURS ✳ LESS FUSS, MORE FLOW ✳ </span></div></div><section class="wrap" id="shop"><h2>Find your next <em>good thing.</em></h2><div class="chips"><button class="chip" data-filter="all" aria-pressed="true">All</button><button class="chip" data-filter="social" aria-pressed="false">Social media</button><button class="chip" data-filter="planning" aria-pressed="false">Planning</button><button class="chip" data-filter="branding" aria-pressed="false">Branding</button></div><div class="grid"><article class="card" data-category="social"><div class="art social">◎</div><small>SOCIAL MEDIA · PREVIEW</small><h3>Small Business Instagram Templates</h3><p>Six coordinated, editable Canva post designs for a consistent look.</p><div class="row"><a class="btn" href="https://wa.me/94714694343?text=I%20want%20to%20order%20the%20Instagram%20Templates.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Order on WhatsApp</a><a class="ghost" href="https://www.canva.com/d/zhZC1bbraycedS1" target="_blank" rel="noopener">Preview ↗</a></div></article><article class="card" data-category="planning"><div class="art planning">▦</div><small>PLANNING · COMING SOON</small><h3>Weekly Focus Planner</h3><p>Map your priorities and make the week feel more intentional.</p><div class="row"><a class="ghost" href="https://wa.me/94714694343?text=Please%20tell%20me%20when%20the%20Weekly%20Focus%20Planner%20is%20available." target="_blank" rel="noopener">Notify me</a></div></article><article class="card" data-category="branding"><div class="art branding">✳</div><small>BRANDING · COMING SOON</small><h3>Mini Brand Starter Kit</h3><p>A simple starting point for your small business look and feel.</p><div class="row"><a class="ghost" href="https://wa.me/94714694343?text=Please%20tell%20me%20when%20the%20Mini%20Brand%20Starter%20Kit%20is%20available." target="_blank" rel="noopener">Notify me</a></div></article></div></section>
+<div class="wrap"><div class="cta"><h2>Have an idea?</h2><p>Message us and we’ll help you find the right tool.</p><a class="btn" href="https://wa.me/94714694343?text=Hi%20Digital%20Nest%21" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></main>
+<footer>© <span id="year"></span> Digital Nest · 071 469 4343</footer>
+<a class="btn float" href="https://wa.me/94714694343?text=Hi%20Digital%20Nest%21" target="_blank" rel="noopener">WhatsApp</a><script>document.getElementById("year").textContent=new Date().getFullYear();
+const chips=document.querySelectorAll(".chip");
+chips.forEach(b=>b.onclick=()=>{chips.forEach(c=>c.setAttribute("aria-pressed",c===b));document.querySelectorAll(".card").forEach(c=>c.hidden=b.dataset.filter!=="all"&&c.dataset.category!==b.dataset.filter)});
+if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll("section h2,.card,.cta").forEach(el=>{el.classList.add("reveal");o.observe(el)})}</script></body></html>
