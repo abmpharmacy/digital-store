@@ -1,32 +1,43 @@
-document.getElementById("year").textContent = new Date().getFullYear();
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
-// Reveal sections gently as they enter the viewport.
-const revealTargets = document.querySelectorAll(
-  ".trust-row, .section-heading, .product-card, .about-mark, .about > div:last-child, .newsletter > div, .newsletter > a"
-);
-revealTargets.forEach((element) => element.classList.add("reveal"));
+// Product category filters
+const filterButtons = document.querySelectorAll(".filter-chip");
+const productCards = document.querySelectorAll(".product-card");
+const emptyState = document.getElementById("empty-state");
 
-if ("IntersectionObserver" in window) {
-  const revealObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      }
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const selected = button.dataset.filter;
+    let visibleCount = 0;
+
+    filterButtons.forEach((item) => {
+      const active = item === button;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-pressed", String(active));
     });
-  }, { threshold: 0.14, rootMargin: "0px 0px -35px 0px" });
 
-  revealTargets.forEach((element) => revealObserver.observe(element));
-} else {
-  revealTargets.forEach((element) => element.classList.add("is-visible"));
-}
+    productCards.forEach((card) => {
+      const visible = selected === "all" || card.dataset.category === selected;
+      card.hidden = !visible;
+      if (visible) visibleCount += 1;
+    });
 
-// Close the loop smoothly when navigating to an on-page section.
+    if (emptyState) emptyState.hidden = visibleCount > 0;
+  });
+});
+
+// Smooth in-page navigation
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", (event) => {
-    const target = document.querySelector(link.getAttribute("href"));
+    const selector = link.getAttribute("href");
+    if (!selector || selector === "#") return;
+    const target = document.querySelector(selector);
     if (!target) return;
     event.preventDefault();
-    target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    target.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start"
+    });
   });
 });
